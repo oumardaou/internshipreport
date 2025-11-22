@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Title Tag -->
+    <title>Contact Us - Skills Bridge</title>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Get in touch with Skills Bridge for inquiries, support, or to learn more about our training programs and job opportunities.">
+    <meta name="keywords"
+          content="Skills Bridge, contact us, support, inquiries, training programs, job opportunities, Rwanda">
+    <meta name="author" content="Skills Bridge">
+    <link rel="canonical" href="https://www.skillsbridge.rw/contact.html">
+    <link rel="shortcut icon" href="assets/images/favicon.png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact Us - Skills Bridge"/>
+    <meta property="og:description"
+          content="Reach out to Skills Bridge for assistance, inquiries, or feedback. We're here to support you in your career journey."/>
+    <meta property="og:image" content="https://www.skillsbridge.rw/assets/images/social-share-image.png"/>
+    <meta property="og:url" content="https://www.skillsbridge.rw/contact.html"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Skills Bridge"/>
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Contact Us - Skills Bridge"/>
+    <meta name="twitter:description"
+          content="Get in touch with Skills Bridge for any inquiries or support regarding our services and training programs."/>
+    <meta name="twitter:image" content="https://www.skillsbridge.rw/assets/images/social-share-image.png"/>
+    <meta name="twitter:url" content="https://www.skillsbridge.rw/contact.html"/>
+    <meta name="twitter:site" content="@YourTwitterHandle"/> <!-- Replace with your Twitter handle -->
+
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png">
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet"/>
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet"/>
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet"/>
+    <!--Custom Css-->
+
+</head>
+
+<body>
+<!--start page Loader -->
+<div id="preloader">
+    <div id="status">
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+</div>
+<!--end page Loader -->
+
+<!-- Begin page -->
+<div>
+
+    <?php require("templates/header.php"); ?>
+
+
+    <div class="main-content">
+
+        <div class="page-content">
+
+            <!-- Start home -->
+            <section class="page-title-box">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="text-center text-white">
+                                <h3 class="mb-4">Contact</h3>
+                                <div class="page-next">
+                                    <nav class="d-inline-block" aria-label="breadcrumb text-center">
+                                        <ol class="breadcrumb justify-content-center">
+                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                            <li class="breadcrumb-item"><a href="javascript:void(0)">Contact</a></li>
+                                            <li class="breadcrumb-item active" aria-current="page"> Contact</li>
+                                        </ol>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                        <!--end col-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!-- end home -->
+
+            <!-- START SHAPE -->
+            <div class="position-relative" style="z-index: 1">
+                <div class="shape">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 250">
+                        <path fill="" fill-opacity="1"
+                              d="M0,192L120,202.7C240,213,480,235,720,234.7C960,235,1200,213,1320,202.7L1440,192L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z"></path>
+                    </svg>
+                </div>
+            </div>
+            <!-- END SHAPE -->
+
+
+            <!-- START CONTACT-PAGE -->
+            <section class="section">
+                <div class="container">
+                    <div class="row align-items-center mt-5">
+                        <div class="col-lg-6">
+                            <div class="section-title mt-4 mt-lg-0">
+                                <h3 class="title">Get in Touch</h3>
+                                <p class="text-muted">Reach out to Skills Bridge for assistance, inquiries, or feedback.
+                                    We're here to support you every step of the way in your career journey.</p>
+                                <form method="post" onsubmit="return validateForm()" class="contact-form mt-4"
+                                      name="myForm" id="myForm">
+                                    <span id="error-msg"></span>
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label for="nameInput" class="form-label">Name</label>
+                                                <input type="text" name="name" id="name" class="form-control"
+                                                       placeholder="Enter your name">
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="emailInput" class="form-label">Email</label>
+                                                <input type="email" class="form-control" id="email" name="email"
+                                                       placeholder="Enter your email">
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="subjectInput" class="form-label">Subject</label>
+                                                <input type="text" class="form-control" id="subjectInput" name="subject"
+                                                       placeholder="Enter your subject">
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label for="messageInput" class="form-label">Your Message</label>
+                                                <textarea class="form-control" id="messageInput"
+                                                          placeholder="Enter your message" name="comments"
+                                                          rows="3"></textarea>
+                                            </div>
+                                        </div><!--end col-->
+                                    </div><!--end row-->
+                                    <div class="text-end">
+                                        <button type="submit" id="submit" name="submit" class="btn btn-primary"> Send
+                                            Message <i class="uil uil-message ms-1"></i></button>
+                                    </div>
+                                </form><!--end form-->
+                            </div>
+                        </div><!--end col-->
+                        <div class="col-lg-5 ms-auto order-first order-lg-last">
+                            <div class="text-center">
+                                <img src="assets/images/contact.png" alt="Contact Skills Bridge" class="img-fluid">
+                            </div>
+                            <div class="mt-4 pt-3">
+                                <div class="d-flex text-muted align-items-center mt-2">
+                                    <div class="flex-shrink-0 fs-22 text-primary">
+                                        <i class="uil uil-map-marker"></i>
+                                    </div>
+                                    <div class="flex-grow-1 ms-2">
+                                        <p class="mb-0">Muhanga, Rwanda</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex text-muted align-items-center mt-2">
+                                    <div class="flex-shrink-0 fs-22 text-primary">
+                                        <i class="uil uil-envelope"></i>
+                                    </div>
+                                    <div class="flex-grow-1 ms-2">
+                                        <p class="mb-0">info@skillsbridge.rw</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex text-muted align-items-center mt-2">
+                                    <div class="flex-shrink-0 fs-22 text-primary">
+                                        <i class="uil uil-phone-alt"></i>
+                                    </div>
+                                    <div class="flex-grow-1 ms-2">
+                                        <p class="mb-0">+250 722 433 665</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--end col-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+
+            <!-- START CONTACT-PAGE -->
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.143356761953!2d29.751598511215473!3d-2.0981873978742285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dcca5757df0a31%3A0xbfeb87d3343e1591!2sICK!5e0!3m2!1sen!2srw!4v1732964524146!5m2!1sen!2srw"
+                        height="450" style="border:0;" width="100%" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+        <!-- End Page-content -->
+
+        <?php require("templates/footer.php"); ?>
+    </div>
+    <!-- end main content-->
+
+</div>
+<!-- END layout-wrapper -->
+
+<!-- JAVASCRIPT -->
+<script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="https://unicons.iconscout.com/release/v4.0.0/script/monochrome/bundle.js"></script>
+
+
+<!-- Switcher Js -->
+<script src="assets/js/pages/switcher.init.js"></script>
+
+<!-- Contact Js -->
+<script src="assets/js/pages/contact.js"></script>
+
+<!-- App Js -->
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

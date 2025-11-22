@@ -1,0 +1,7 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# Allow access without .php extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
